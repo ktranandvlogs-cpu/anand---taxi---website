@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anand Taxi - All India Taxi Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">🚕 Anand Taxi</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#cars">Cars</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Book Taxi Anywhere in India</h1>
+      <p>Local, Airport, Outstation, One Way & Round Trip taxi booking.</p>
+      <a href="#booking" class="btn">Book Taxi Now</a>
+    </div>
+  </section>
+
+  <section class="quick-box">
+    <div>
+      <h3>24/7 Support</h3>
+      <p>Call & WhatsApp booking available.</p>
+    </div>
+    <div>
+      <h3>Verified Drivers</h3>
+      <p>Safe and professional taxi service.</p>
+    </div>
+    <div>
+      <h3>All India Service</h3>
+      <p>Delhi, Noida, Patna, Lucknow, Mumbai and more.</p>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Our Taxi Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Airport Taxi</h3><p>Airport pickup and drop service.</p></div>
+      <div class="card"><h3>Local Taxi</h3><p>City ride and hourly rental.</p></div>
+      <div class="card"><h3>Outstation Taxi</h3><p>One way and round trip booking.</p></div>
+      <div class="card"><h3>Corporate Taxi</h3><p>Office and business travel service.</p></div>
+    </div>
+  </section>
+
+  <section id="cars" class="section grey">
+    <h2>Choose Your Car</h2>
+    <div class="cards">
+      <div class="car-card"><h3>Hatchback</h3><p>₹12/km</p><span>Swift, WagonR etc.</span></div>
+      <div class="car-card"><h3>Sedan</h3><p>₹14/km</p><span>Dzire, Etios etc.</span></div>
+      <div class="car-card"><h3>SUV</h3><p>₹18/km</p><span>Ertiga, Xylo etc.</span></div>
+      <div class="car-card"><h3>Innova</h3><p>₹22/km</p><span>Premium family ride.</span></div>
+    </div>
+  </section>
+
+  <section id="booking" class="section booking-section">
+    <div class="booking-box">
+      <h2>Book Your Taxi</h2>
+      <form id="bookingForm">
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="tel" id="phone" placeholder="Mobile Number" required />
+        </div>
+        <div class="form-row">
+          <input type="text" id="pickup" placeholder="Pickup Location" required />
+          <input type="text" id="drop" placeholder="Drop Location" required />
+        </div>
+        <div class="form-row">
+          <input type="date" id="date" required />
+          <input type="time" id="time" required />
+        </div>
+        <div class="form-row">
+          <select id="tripType" required>
+            <option value="">Select Trip Type</option>
+            <option>One Way</option>
+            <option>Round Trip</option>
+            <option>Local</option>
+            <option>Airport</option>
+          </select>
+          <select id="carType" required>
+            <option value="">Select Car</option>
+            <option value="Hatchback">Hatchback - ₹12/km</option>
+            <option value="Sedan">Sedan - ₹14/km</option>
+            <option value="SUV">SUV - ₹18/km</option>
+            <option value="Innova">Innova - ₹22/km</option>
+          </select>
+        </div>
+        <input type="number" id="distance" placeholder="Estimated Distance in KM" required />
+        <textarea id="message" placeholder="Extra message / luggage / special request"></textarea>
+        <button type="submit" class="btn full-btn">Check Fare & WhatsApp Booking</button>
+      </form>
+      <div id="result" class="result"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Why Choose Anand Taxi?</h2>
+    <div class="cards">
+      <div class="card"><h3>Transparent Fare</h3><p>No hidden charges.</p></div>
+      <div class="card"><h3>Clean Cars</h3><p>Comfortable and neat vehicles.</p></div>
+      <div class="card"><h3>Easy Booking</h3><p>Website, call and WhatsApp booking.</p></div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <h2>Anand Taxi</h2>
+    <p>All India Taxi Booking Service</p>
+    <p>Call/WhatsApp: <strong>9310159721</strong></p>
+    <p>Email: info@anandtaxi.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
